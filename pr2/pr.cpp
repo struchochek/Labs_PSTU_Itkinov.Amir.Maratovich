@@ -3,42 +3,42 @@
 #include <windows.h>
 using namespace std;
 
-void Fillarray(int* const arr, const int size)//заполнение д.м. рандомно
-{
-    for (int i = 0; i < size; i++)
-        arr[i] = rand()%10;
-}
-void Showarray(const int* const arr, const int size)//вывод д.м.
-{
-    for (int i = 0; i < size; i++)
-        cout << arr[i] << ' ';
-    cout << endl;
-}
+// void Fillarray(int* const arr, const int size)//заполнение д.м. рандомно
+// {
+//     for (int i = 0; i < size; i++)
+//         arr[i] = rand()%10;
+// }
+// void Showarray(const int* const arr, const int size)//вывод д.м.
+// {
+//     for (int i = 0; i < size; i++)
+//         cout << arr[i] << ' ';
+//     cout << endl;
+// }
 
-void pushback(int *&arr, int &size, int const value) //добавить в конец
-{
-    int *arrz = new int[size+1];
-    for (int i = 0; i < size; i++)
-        arrz[i] = arr[i];
-    arrz[size] = value;
-    delete[]arr;
-    arr = arrz;
-    size++;
-    delete[]arrz;
-}
+// void pushback(int *&arr, int &size, int const value) //добавить в конец
+// {
+//     int *arrz = new int[size+1];
+//     for (int i = 0; i < size; i++)
+//         arrz[i] = arr[i];
+//     arrz[size] = value;
+//     delete[]arr;
+//     arr = arrz;
+//     size++;
+//     delete[]arrz;
+// }
 
-void popback(int *&arr, int  &size) //убрать последний элемент
-{
-    size--;
-    int *newarr = new int[size];
-    for (int i = 0; i < size; i++)
-        newarr[i] = arr[i];
-    delete[]arr;
-    arr = newarr;
-    delete[]newarr;
-}
+// void popback(int *&arr, int  &size) //убрать последний элемент
+// {
+//     size--;
+//     int *newarr = new int[size];
+//     for (int i = 0; i < size; i++)
+//         newarr[i] = arr[i];
+//     delete[]arr;
+//     arr = newarr;
+//     delete[]newarr;
+// }
 
-void kolvo_str(string stroka)//подсчёт слов в строке
+// void kolvo_str(string stroka)//подсчёт слов в строке
 {
     int count = 1;
     for (int i = 0; i < stroka.size(); i++)
@@ -109,27 +109,76 @@ void kolvo_str(string stroka)//подсчёт слов в строке
 // #pragma endregion
 
 // #pragma region //классы
-// class human
-// {
-// public:
-//     int age;
-//     int weight;
-//     string name;
-//     void print()
-//     {
-//         cout << name << "\t" << age << "\t" << weight << "\t" << endl;
-//     }
-// };
-// int main()
-// {
-//     human me;
-//     me.age = 17;
-//     me.weight = 55;
-//     me.name = "AMIR";
-//     me.print();
-//     return 0;
-// }
-// #pragma endregion
+class point
+{
+private:
+    int x;
+    int y;
+;
+;
+public:
+    int age;
+    string name;
+;    
+    ;
+    point()
+    {
+        x = 0;
+        y = 0;
+        cout << this << endl;
+    }
+    ;
+    point(int x, int y) //конструктор
+    {
+        this->x = x;
+        this->y = y;
+        cout << this << endl;
+        cout << "kons\n";
+    }
+    ;
+    ~point() //деструктор
+    {
+        cout << "des\n";
+    }
+    ;
+    int getx() //геттеры и сеттеры
+    {
+        return x;
+    }
+    void setx(int valuex)
+    {
+        x = valuex;
+    }
+    ;
+    int gety()
+    {
+        return y;
+    }
+    void sety(int valuey)
+    {
+        y = valuey;
+    }
+    ;
+    ;
+    void print()
+    {
+        cout << "X = " << x << "\t" << "Y = " << y << endl;
+    }
+};
+;
+;
+void main()
+{
+    point a(10, 56);
+    point b(11, 57);
+    // a.setx(10);
+    // a.sety(5);
+    a.print();
+    b.print();
+    ;
+;
+}
+#pragma endregion
 
 
 
@@ -137,14 +186,4 @@ void kolvo_str(string stroka)//подсчёт слов в строке
 
 
 
-
-// int main()    
-// {
-//     SetConsoleCP(65001);
-//     SetConsoleOutputCP(65001);
-//     int(*fpointer)(int b);
-//     fpointer = f2;
-//     fpointer(10);
-//     return 0;
-// } 
 
